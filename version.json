@@ -1,23 +1,23 @@
 {
-  "version": "1.8.61",
+  "version": "1.8.62",
   "name": "MediaFetch Adobe CEP",
-  "standardVersion": "1.8.33",
-  "proVersion": "1.8.61",
+  "standardVersion": "1.8.34",
+  "proVersion": "1.8.62",
   "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
   "standardPackageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
   "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Pro_Update.zip",
   "backupStandardPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Standard_Update.zip",
   "updateUrl": "https://github.com/Kairesh/Mediafetch-App/releases/latest",
-  "releaseNotes": "Added Responsive Landscape Split-Layout: widen the panel (720px+) to view Controls on the left and Downloads side-by-side on the right, or narrow it to snap back to compact portrait mode. Includes a one-time What's New notice.",
+  "releaseNotes": "Restored Premiere Pro timeline auto-import (fixed active project HostObject comparison in hostscript.jsx) and moved Analyzed Media Details into the right column above Downloads in landscape view.",
   "pro": {
-    "version": "1.8.61",
+    "version": "1.8.62",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
-    "releaseNotes": "Added Responsive Landscape Split-Layout: widen the panel (720px+) to view Controls on the left and Downloads side-by-side on the right, or narrow it to snap back to compact portrait mode. Includes a one-time What's New notice."
+    "releaseNotes": "Restored Premiere Pro timeline auto-import (fixed active project HostObject comparison in hostscript.jsx) and moved Analyzed Media Details into the right column above Downloads in landscape view."
   },
   "standard": {
-    "version": "1.8.33",
+    "version": "1.8.34",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
-    "releaseNotes": "Added Responsive Landscape Split-Layout: widen the panel (720px+) to view Controls on the left and Downloads side-by-side on the right, or narrow it to snap back to compact portrait mode. Includes a one-time What's New notice."
+    "releaseNotes": "Moved Analyzed Media Details into the right column above Downloads in landscape view (720px+)."
   },
   "mobile": {
     "version": "1.0.56",
