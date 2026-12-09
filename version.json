@@ -1,7 +1,7 @@
 {
   "version": "1.8.62",
   "name": "MediaFetch Adobe CEP",
-  "standardVersion": "1.8.34",
+  "standardVersion": "1.8.35",
   "proVersion": "1.8.62",
   "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
   "standardPackageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
@@ -15,9 +15,9 @@
     "releaseNotes": "Restored Premiere Pro timeline auto-import (fixed active project HostObject comparison in hostscript.jsx) and moved Analyzed Media Details into the right column above Downloads in landscape view."
   },
   "standard": {
-    "version": "1.8.34",
+    "version": "1.8.35",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
-    "releaseNotes": "Moved Analyzed Media Details into the right column above Downloads in landscape view (720px+)."
+    "releaseNotes": "Removed Pro-only themes, ambient gradients, workspace automation, and cloud link access from Standard Edition; fixed Standard vs. Pro side-by-side coexistence across Premiere Pro / After Effects restarts; restored Standard Settings modal & accent color switcher."
   },
   "mobile": {
     "version": "1.0.56",
