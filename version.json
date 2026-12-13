@@ -1,23 +1,23 @@
 {
-  "version": "1.8.62",
+  "version": "1.8.63",
   "name": "MediaFetch Adobe CEP",
-  "standardVersion": "1.8.35",
-  "proVersion": "1.8.62",
+  "standardVersion": "1.8.36",
+  "proVersion": "1.8.63",
   "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
   "standardPackageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
   "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Pro_Update.zip",
   "backupStandardPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Standard_Update.zip",
   "updateUrl": "https://github.com/Kairesh/Mediafetch-App/releases/latest",
-  "releaseNotes": "Restored Premiere Pro timeline auto-import (fixed active project HostObject comparison in hostscript.jsx) and moved Analyzed Media Details into the right column above Downloads in landscape view.",
+  "releaseNotes": "Unified Saved Theme Presets (saving Glass Material, Gradient Colors, Position, Opacity, and Accent Color in one preset with Edit/Duplicate/Delete), added Gradient Opacity (10%-100%) with soft custom gradient rendering, upgraded Glass Settings modals to Rasgulla translucent UI, and replaced native color pickers with the custom HSB/RGB/HEX Color Picker.",
   "pro": {
-    "version": "1.8.62",
+    "version": "1.8.63",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
-    "releaseNotes": "Restored Premiere Pro timeline auto-import (fixed active project HostObject comparison in hostscript.jsx) and moved Analyzed Media Details into the right column above Downloads in landscape view."
+    "releaseNotes": "Unified Saved Theme Presets (saving Glass Material, Gradient Colors, Position, Opacity, and Accent Color in one preset with Edit/Duplicate/Delete), added Gradient Opacity (10%-100%) with soft custom gradient rendering, upgraded Glass Settings modals to Rasgulla translucent UI, and replaced native color pickers with the custom HSB/RGB/HEX Color Picker."
   },
   "standard": {
-    "version": "1.8.35",
+    "version": "1.8.36",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
-    "releaseNotes": "Removed Pro-only themes, ambient gradients, workspace automation, and cloud link access from Standard Edition; fixed Standard vs. Pro side-by-side coexistence across Premiere Pro / After Effects restarts; restored Standard Settings modal & accent color switcher."
+    "releaseNotes": "Added custom HSB/RGB/HEX Color Picker popover for Accent Color selection, Edit/Duplicate/Delete controls for saved accent presets, and crisp single-line Settings tabs."
   },
   "mobile": {
     "version": "1.0.56",
