@@ -1,23 +1,23 @@
 {
-  "version": "1.8.66",
+  "version": "1.8.67",
   "name": "MediaFetch Adobe CEP",
-  "standardVersion": "1.8.39",
-  "proVersion": "1.8.66",
+  "standardVersion": "1.8.40",
+  "proVersion": "1.8.67",
   "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
   "standardPackageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
   "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Pro_Update.zip",
   "backupStandardPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Standard_Update.zip",
   "updateUrl": "https://github.com/Kairesh/Mediafetch-App/releases/latest",
-  "releaseNotes": "Added auto-sliding Settings tab bar when clicking tabs, plus subtle left/right scroll arrows, drag-to-scroll, and vertical mouse-wheel horizontal scrolling so every Settings section stays easy to reach on narrow panels.",
+  "releaseNotes": "Fixed YouTube/media downloads failing with 'skipCookies is not defined' and completely isolated MediaFetch Standard (port 48923, queue.standard.json) from MediaFetch Pro (port 48924, queue.pro.json) so both extensions run independently without mixing queues or daemons.",
   "pro": {
-    "version": "1.8.66",
+    "version": "1.8.67",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
-    "releaseNotes": "Added auto-sliding Settings tab bar when clicking tabs, plus subtle left/right scroll arrows, drag-to-scroll, and vertical mouse-wheel horizontal scrolling so every Settings section stays easy to reach on narrow panels."
+    "releaseNotes": "Isolated MediaFetch Pro's background daemon (port 48924) and queue storage (queue.pro.json) from MediaFetch Standard (port 48923) so running both side-by-side never mixes queues or connects to Standard's daemon."
   },
   "standard": {
-    "version": "1.8.39",
+    "version": "1.8.40",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
-    "releaseNotes": "Added auto-sliding Settings tab bar when clicking tabs, plus subtle left/right scroll arrows, drag-to-scroll, and vertical mouse-wheel horizontal scrolling on narrow panels."
+    "releaseNotes": "Fixed 'skipCookies is not defined' download failure on YouTube/media links, and isolated MediaFetch Standard on port 48923 with its own queue and standard edition tag so downloads always appear inside Standard."
   },
   "mobile": {
     "version": "1.0.58",
