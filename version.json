@@ -20,15 +20,16 @@
     "releaseNotes": "Pinned Settings navigation tabs across all panes, fixed duplicate native dropdown text across all selectors, and added click-to-reveal buyer name in the Settings license header."
   },
   "mobile": {
-    "version": "1.0.56",
-    "versionCode": 56,
-    "releaseDate": "2026-11-21",
+    "version": "1.0.57",
+    "versionCode": 57,
+    "releaseDate": "2026-12-14",
     "apkUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch.apk",
     "mandatory": false,
     "releaseNotes": [
-      "Added dedicated Vimeo and Snapchat video/story extractors.",
-      "Fixed multi-video portfolio website detection as playable playlists.",
-      "Optimized progressive video stream trimming fallback and CDN header compliance."
+      "Fixed Trim Range exact start and end timestamps across YouTube DASH, social progressive MP4, and HLS streams.",
+      "Eliminated audio/video timestamp mismatch on trimmed clips using sidx/tfdt clock alignment and dual-extractor isolation.",
+      "Added frame-accurate Media3 Smart Trim so clips begin and end on the exact selected timestamps with locked A/V sync.",
+      "Improved in-app update download progress feedback when Content-Length is chunked."
     ]
   }
 }
