@@ -1,23 +1,23 @@
 {
-  "version": "1.8.67",
+  "version": "1.8.68",
   "name": "MediaFetch Adobe CEP",
-  "standardVersion": "1.8.40",
-  "proVersion": "1.8.67",
+  "standardVersion": "1.8.41",
+  "proVersion": "1.8.68",
   "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
   "standardPackageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
   "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Pro_Update.zip",
   "backupStandardPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Standard_Update.zip",
   "updateUrl": "https://github.com/Kairesh/Mediafetch-App/releases/latest",
-  "releaseNotes": "Fixed YouTube/media downloads failing with 'skipCookies is not defined' and completely isolated MediaFetch Standard (port 48923, queue.standard.json) from MediaFetch Pro (port 48924, queue.pro.json) so both extensions run independently without mixing queues or daemons.",
+  "releaseNotes": "Added isolated Business / Studio Team keys: first workstation gets Studio Admin team controls (name-only member list, Rename, Deactivate, key-scoped Block & Unblock), other team workstations enter their own name, and Individual multi-device keys stay 100% separate.",
   "pro": {
-    "version": "1.8.67",
+    "version": "1.8.68",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
-    "releaseNotes": "Isolated MediaFetch Pro's background daemon (port 48924) and queue storage (queue.pro.json) from MediaFetch Standard (port 48923) so running both side-by-side never mixes queues or connects to Standard's daemon."
+    "releaseNotes": "Added isolated Business / Studio Team keys: Studio Admins can manage active editors by name from Settings (Rename, Deactivate, key-scoped Block & Unblock), other team workstations enter their own name, and Individual multi-PC keys remain completely separate."
   },
   "standard": {
-    "version": "1.8.40",
+    "version": "1.8.41",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
-    "releaseNotes": "Fixed 'skipCookies is not defined' download failure on YouTube/media links, and isolated MediaFetch Standard on port 48923 with its own queue and standard edition tag so downloads always appear inside Standard."
+    "releaseNotes": "Added isolated Business / Studio Team keys: Studio Admins can manage active editors by name from Settings (Rename, Deactivate, key-scoped Block & Unblock), other team workstations enter their own name, and Individual multi-PC keys remain untouched."
   },
   "mobile": {
     "version": "1.0.58",
