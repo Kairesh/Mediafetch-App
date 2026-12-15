@@ -1,23 +1,23 @@
 {
-  "version": "1.8.68",
+  "version": "1.8.69",
   "name": "MediaFetch Adobe CEP",
-  "standardVersion": "1.8.41",
-  "proVersion": "1.8.68",
+  "standardVersion": "1.8.42",
+  "proVersion": "1.8.69",
   "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
   "standardPackageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
   "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Pro_Update.zip",
   "backupStandardPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Standard_Update.zip",
   "updateUrl": "https://github.com/Kairesh/Mediafetch-App/releases/latest",
-  "releaseNotes": "Added isolated Business / Studio Team keys: first workstation gets Studio Admin team controls (name-only member list, Rename, Deactivate, key-scoped Block & Unblock), other team workstations enter their own name, and Individual multi-device keys stay 100% separate.",
+  "releaseNotes": "Fixed build obfuscation identifier collision that froze Settings tabs and Close/Save buttons in Pro v1.8.68, plus isolated Business Studio Team keys (Admin team controls, name-only seats, Rename/Deactivate/Block/Unblock).",
   "pro": {
-    "version": "1.8.68",
+    "version": "1.8.69",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
-    "releaseNotes": "Added isolated Business / Studio Team keys: Studio Admins can manage active editors by name from Settings (Rename, Deactivate, key-scoped Block & Unblock), other team workstations enter their own name, and Individual multi-PC keys remain completely separate."
+    "releaseNotes": "Fixed a build script symbol collision that froze Settings tabs and Close/Save buttons in v1.8.68, while keeping Business Studio Team keys and all Pro features working cleanly."
   },
   "standard": {
-    "version": "1.8.41",
+    "version": "1.8.42",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
-    "releaseNotes": "Added isolated Business / Studio Team keys: Studio Admins can manage active editors by name from Settings (Rename, Deactivate, key-scoped Block & Unblock), other team workstations enter their own name, and Individual multi-PC keys remain untouched."
+    "releaseNotes": "Added unique module symbol isolation during packaging to guarantee zero script collisions, plus Business Studio Team key support."
   },
   "mobile": {
     "version": "1.0.58",
