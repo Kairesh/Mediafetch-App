@@ -1,23 +1,23 @@
 {
-  "version": "1.8.70",
+  "version": "1.8.71",
   "name": "MediaFetch Adobe CEP",
-  "standardVersion": "1.8.43",
-  "proVersion": "1.8.70",
+  "standardVersion": "1.8.44",
+  "proVersion": "1.8.71",
   "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
   "standardPackageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
   "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Pro_Update.zip",
   "backupStandardPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Standard_Update.zip",
   "updateUrl": "https://github.com/Kairesh/Mediafetch-App/releases/latest",
-  "releaseNotes": "Updated official MediaFetch support contact email to support@kaifxstudio.com across plugins, license portal, and documentation.",
+  "releaseNotes": "Moved Business Studio workstation management to kaifxstudio.com/account for stronger security and a cleaner Adobe panel.",
   "pro": {
-    "version": "1.8.70",
+    "version": "1.8.71",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
-    "releaseNotes": "Updated official support contact email to support@kaifxstudio.com across license activation, recovery, and documentation."
+    "releaseNotes": "Moved Business Studio workstation management to kaifxstudio.com/account for stronger security and a cleaner Adobe panel."
   },
   "standard": {
-    "version": "1.8.43",
+    "version": "1.8.44",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
-    "releaseNotes": "Updated official support contact email to support@kaifxstudio.com across license activation, recovery, and documentation."
+    "releaseNotes": "Moved Business Studio workstation management to kaifxstudio.com/account for stronger security and a cleaner Adobe panel."
   },
   "mobile": {
     "version": "1.0.58",
