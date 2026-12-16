@@ -1,18 +1,18 @@
 {
-  "version": "1.8.71",
+  "version": "1.8.72",
   "name": "MediaFetch Adobe CEP",
   "standardVersion": "1.8.45",
-  "proVersion": "1.8.71",
+  "proVersion": "1.8.72",
   "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
   "standardPackageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
   "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Pro_Update.zip",
   "backupStandardPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Standard_Update.zip",
   "updateUrl": "https://github.com/Kairesh/Mediafetch-App/releases/latest",
-  "releaseNotes": "Moved Business Studio workstation management to kaifxstudio.com/account for stronger security and a cleaner Adobe panel.",
+  "releaseNotes": "Added Avengers: Doomsday Season Theme Presets (Doctor Doom, Odinforce Thor, Fantastic Four, Scarlet Witch & Loki) with live WebGL shaders for Glass UIs.",
   "pro": {
-    "version": "1.8.71",
+    "version": "1.8.72",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
-    "releaseNotes": "Moved Business Studio workstation management to kaifxstudio.com/account for stronger security and a cleaner Adobe panel."
+    "releaseNotes": "Added Avengers: Doomsday Season Theme Presets (Doctor Doom, Odinforce Thor, Fantastic Four, Scarlet Witch & Loki) with live WebGL shaders for Glass UIs."
   },
   "standard": {
     "version": "1.8.45",
