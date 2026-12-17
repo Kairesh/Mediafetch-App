@@ -1,18 +1,18 @@
 {
-  "version": "1.8.73",
+  "version": "1.8.74",
   "name": "MediaFetch Adobe CEP",
   "standardVersion": "1.8.45",
-  "proVersion": "1.8.73",
+  "proVersion": "1.8.74",
   "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
   "standardPackageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
   "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Pro_Update.zip",
   "backupStandardPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Standard_Update.zip",
   "updateUrl": "https://github.com/Kairesh/Mediafetch-App/releases/latest",
-  "releaseNotes": "Fixed switching directly between Avengers: Doomsday Season Themes and Adobe Sync mode, refined dark Theme Settings controls in Adobe Sync, and updated License Agreement.",
+  "releaseNotes": "Avengers: Doomsday Season Themes v2: upgraded animated shaders with dual Yellow + Electric Blue lightning on Odinforce Thor, renamed Wanda badge on Scarlet Witch, and added an Animation ON/OFF RAM-saving switch.",
   "pro": {
-    "version": "1.8.73",
+    "version": "1.8.74",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
-    "releaseNotes": "Fixed switching directly between Avengers: Doomsday Season Themes and Adobe Sync mode, refined dark Theme Settings controls in Adobe Sync, and updated License Agreement."
+    "releaseNotes": "Avengers: Doomsday Season Themes v2: upgraded animated shaders with dual Yellow + Electric Blue lightning on Odinforce Thor, renamed Wanda badge on Scarlet Witch, and added an Animation ON/OFF RAM-saving switch."
   },
   "standard": {
     "version": "1.8.45",
