@@ -1,18 +1,18 @@
 {
-  "version": "1.8.75",
+  "version": "1.8.76",
   "name": "MediaFetch Adobe CEP",
   "standardVersion": "1.8.45",
-  "proVersion": "1.8.75",
+  "proVersion": "1.8.76",
   "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
   "standardPackageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Standard_Update.zip",
   "backupPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Pro_Update.zip",
   "backupStandardPackageUrl": "https://cdn.jsdelivr.net/gh/Kairesh/Mediafetch-App@main/MediaFetch_Standard_Update.zip",
   "updateUrl": "https://github.com/Kairesh/Mediafetch-App/releases/latest",
-  "releaseNotes": "Cinema Season Presets + Dual Storm & RAM Toggle: updated animated glass presets (Emerald Arcana, Dual Storm, Quad Elements, Crimson Vortex, Timeline Aurora) with vivid shaders and Animation ON/OFF control.",
+  "releaseNotes": "Workspace Automation & Gradient Lock: fixed Pr/Ae auto-switching to active project download folders, separated per-project panel Downloads queues while keeping All History global, and locked Gradient Position (Left/Center/Right) against resets.",
   "pro": {
-    "version": "1.8.75",
+    "version": "1.8.76",
     "packageUrl": "https://raw.githubusercontent.com/Kairesh/Mediafetch-App/main/MediaFetch_Pro_Update.zip",
-    "releaseNotes": "Cinema Season Presets + Dual Storm & RAM Toggle: updated animated glass presets (Emerald Arcana, Dual Storm, Quad Elements, Crimson Vortex, Timeline Aurora) with vivid shaders and Animation ON/OFF control."
+    "releaseNotes": "Workspace Automation & Gradient Lock: fixed Pr/Ae auto-switching to active project download folders, separated per-project panel Downloads queues while keeping All History global, and locked Gradient Position (Left/Center/Right) against resets."
   },
   "standard": {
     "version": "1.8.45",
